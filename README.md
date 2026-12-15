@@ -34,7 +34,7 @@
 
 ##  Problem Statement
 
-Most diet plans fail because they are **generic** — designed for the average person, not for *you*.
+Most diet plans not work because they are **generic** — designed for the average person, not for *you*.
 
 Two people with the same weight-loss goal can need completely different nutrition strategies depending on age, activity level, blood sugar, and cholesterol. **Arogya Plan AI** solves this by training a K-Nearest Neighbors model on diverse health profiles to match users with their most suitable diet category.
 
